@@ -69,6 +69,4 @@ Based in Montreal, Canada.
 
 Open to software development opportunities and technical collaborations.
 
-## Connect With Me
-
 [LinkedIn](https://www.linkedin.com/in/djibrilkounta/)
