@@ -24,7 +24,7 @@ My interests include backend development, full-stack applications, software arch
 - HTML, CSS, Vite
 
 **Databases**
-- PostgreSQL, SQL Server, SQL
+- PostgreSQL, SQL Server, SQLite, SQL
 
 **Software Engineering**
 - Software Architecture, SOLID, Design Patterns
