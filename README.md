@@ -24,13 +24,20 @@ I like to follow a feature from the user's first interaction to the data it chan
 
 | Domain | Technologies |
 | --- | --- |
-| **Languages** | C#, TypeScript, JavaScript, SQL, C++ |
-| **Backend** | .NET, ASP.NET Core, REST APIs, Entity Framework Core |
-| **Frontend** | React, Next.js, HTML5, CSS3, Tailwind CSS |
-| **Desktop** | WPF, XAML |
-| **Databases** | PostgreSQL, SQL Server, SQLite |
-| **Testing** | xUnit, unit testing, integration testing |
-| **Tools** | Git, GitHub, Visual Studio, VS Code, Linux, WSL |
+| **Backend** | C#, .NET, ASP.NET Core, REST APIs, Identity, Entity Framework Core |
+| **Frontend** | TypeScript, JavaScript, React, Next.js, Vite, HTML, CSS, Tailwind CSS |
+| **Windows desktop** | WPF, XAML, MVVM |
+| **Data** | SQL, PostgreSQL, SQLite |
+| **Development** | Git, GitHub, Visual Studio, VS Code, Ubuntu on WSL 2 |
+| **Additional experience** | C++, SQL Server |
+
+### Testing and delivery roadmap
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="32" height="32"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" title="GitHub Actions" width="32" height="32"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/vitejs/vitejs-original.svg" alt="Vite" title="Vite" width="32" height="32"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/playwright/playwright-original.svg" alt="Playwright" title="Playwright" width="32" height="32">
+
+- **Continuous integration** — Run lint, type checks, builds and tests with GitHub Actions. Cover business rules with xUnit and critical web journeys with Playwright.
+- **Web delivery** — Use Docker Compose for local services, publish versioned images to GitHub Container Registry and deploy approved builds behind Caddy on Linux.
+- **Windows delivery** — Build WPF on Windows and verify release packages before publishing them through GitHub Releases.
 
 ## Software Engineering
 
