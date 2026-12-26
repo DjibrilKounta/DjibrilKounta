@@ -22,22 +22,19 @@ I like to follow a feature from the user's first interaction to the data it chan
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" title="Tailwind CSS" width="32" height="32"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="32" height="32"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/sqlite/sqlite-original.svg" alt="SQLite" title="SQLite" width="32" height="32"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++" width="32" height="32"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg" alt="Git" title="Git" width="32" height="32"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/visualstudio/visualstudio-original.svg" alt="Visual Studio" title="Visual Studio" width="32" height="32"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/vscode/vscode-original.svg" alt="VS Code" title="VS Code" width="32" height="32"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="32" height="32">
 
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="32" height="32"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" title="GitHub Actions" width="32" height="32"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/vitejs/vitejs-original.svg" alt="Vite" title="Vite" width="32" height="32"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/playwright/playwright-original.svg" alt="Playwright" title="Playwright" width="32" height="32">
+
 | Domain | Technologies |
 | --- | --- |
 | **Backend** | C#, .NET, ASP.NET Core, REST APIs, Identity, Entity Framework Core |
 | **Frontend** | TypeScript, JavaScript, React, Next.js, Vite, HTML, CSS, Tailwind CSS |
 | **Windows desktop** | WPF, XAML, MVVM |
 | **Data** | SQL, PostgreSQL, SQLite |
+| **Testing** | xUnit, Playwright, unit, integration and end-to-end testing |
+| **CI/CD** | GitHub Actions, GitHub Container Registry, GitHub Releases |
+| **Infrastructure** | Docker, Docker Compose, Linux, Caddy, HTTPS |
 | **Development** | Git, GitHub, Visual Studio, VS Code, Ubuntu on WSL 2 |
 | **Additional experience** | C++, SQL Server |
-
-### Testing and delivery roadmap
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="32" height="32"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" title="GitHub Actions" width="32" height="32"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/vitejs/vitejs-original.svg" alt="Vite" title="Vite" width="32" height="32"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/playwright/playwright-original.svg" alt="Playwright" title="Playwright" width="32" height="32">
-
-- **Continuous integration** — Run lint, type checks, builds and tests with GitHub Actions. Cover business rules with xUnit and critical web journeys with Playwright.
-- **Web delivery** — Use Docker Compose for local services, publish versioned images to GitHub Container Registry and deploy approved builds behind Caddy on Linux.
-- **Windows delivery** — Build WPF on Windows and verify release packages before publishing them through GitHub Releases.
 
 ## Software Engineering
 
@@ -46,13 +43,9 @@ I like to follow a feature from the user's first interaction to the data it chan
 - Data modeling, database design and API integration
 - Debugging, automated testing, security and performance optimization
 
-## Areas of Interest
-
-I'm interested in how web and desktop applications can share business logic and backend services. I also explore software automation and AI integration.
-
 ## Projects
 
-My [Portfolio](https://github.com/DjibrilKounta/Portfolio) is a bilingual Next.js application in development. It supports English and French, light and dark themes, and keyboard navigation.
+My [Portfolio](https://github.com/DjibrilKounta/Portfolio) is a bilingual Next.js application. It supports English and French, light and dark themes, and keyboard navigation.
 
 Explore my pinned repositories for more examples of my work and the engineering decisions behind it.
 
